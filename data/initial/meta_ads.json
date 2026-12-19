@@ -1,0 +1,10 @@
+{
+  "data": [
+    {"date_start":"2026-12-14","campaign_id":"M001","campaign_name":"Social - Awareness","impressions":"15000","clicks":"450","spend":"600.00","purchases":"15","purchase_value":"1800.00"},
+    {"date_start":"2026-12-14","campaign_id":"M002","campaign_name":"Social - Retargeting","impressions":"5000","clicks":"500","spend":"450.00","purchases":"35","purchase_value":"4200.00"},
+    {"date_start":"2026-12-15","campaign_id":"M001","campaign_name":"Social - Awareness","impressions":"16000","clicks":"480","spend":"640.00","purchases":"16","purchase_value":"1920.00"},
+    {"date_start":"2026-12-15","campaign_id":"M002","campaign_name":"Social - Retargeting","impressions":"5200","clicks":"520","spend":"468.00","purchases":"40","purchase_value":"4800.00"},
+    {"date_start":"2026-12-16","campaign_id":"M001","campaign_name":"Social - Awareness","impressions":"14000","clicks":"420","spend":"560.00","purchases":"14","purchase_value":"1680.00"},
+    {"date_start":"2026-12-16","campaign_id":"M002","campaign_name":"Social - Retargeting","impressions":"5500","clicks":"550","spend":"495.00","purchases":"42","purchase_value":"5040.00"}
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "data": [
+    {"date_start":"2026-12-17","campaign_id":"M001","campaign_name":"Social - Awareness","impressions":"17000","clicks":"510","spend":"680.00","purchases":"17","purchase_value":"2040.00"},
+    {"date_start":"2026-12-17","campaign_id":"M002","campaign_name":"Social - Retargeting","impressions":"6000","clicks":"600","spend":"540.00","purchases":"45","purchase_value":"5400.00"}
+  ]
+}

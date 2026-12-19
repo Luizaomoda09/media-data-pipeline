@@ -1,0 +1,5 @@
+date,campaign_id,campaign_name,impressions,clicks,cost_brl,conversions,revenue_brl
+2026-12-16,G001,Search - Electronics,11000,610,975.00,34,5100.00
+2026-12-16,G002,Search - Brand,10000,900,675.00,55,4400.00
+2026-12-17,G001,Search - Electronics,13000,720,1152.00,38,5700.00
+2026-12-17,G002,Search - Brand,11000,990,742.50,58,4640.00
